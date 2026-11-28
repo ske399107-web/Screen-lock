@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SleepLock</string>
+    <string name="device_admin_label">SleepLock Instant Screen Lock</string>
+    <string name="device_admin_description">Allows SleepLock to lock your screen automatically when your one-shot Bedtime Lock timer finishes. Uses zero background battery.</string>
+    <string name="device_admin_explanation">Enable Instant Screen Lock so SleepLock can lock your device when the Bedtime Lock timer ends—even while watching videos.</string>
+
+    <string name="nav_sleep_guard">Sleep Guard</string>
+    <string name="nav_phone_settings">Phone Settings</string>
+
+    <string name="badge_zero_battery">0% Background Battery</string>
+    <string name="header_subtitle">Native touch-inactivity timeout &amp; one-shot bedtime lock</string>
+
+    <string name="card_os_timeout_title">Touch-Inactivity Auto-Lock</string>
+    <string name="card_os_timeout_subtitle">Handled directly by Android OS. Resets on every screen touch with zero background app usage.</string>
+    <string name="label_current_timeout">Current OS Timeout</string>
+    <string name="label_recommended_15m">15m ★</string>
+    <string name="btn_grant_write_settings">Allow System Timeout Control</string>
+    <string name="msg_write_settings_required">Grant "Modify system settings" once so SleepLock can set your phone\'s 15-minute screen timeout directly.</string>
+
+    <string name="card_bedtime_title">Bedtime Video Lock</string>
+    <string name="card_bedtime_subtitle">Video apps keep your screen awake even without touches. Arm a single OS alarm before sleep—no background service runs.</string>
+    <string name="label_pause_media">Pause video &amp; audio on lock</string>
+    <string name="label_pause_media_desc">Stops YouTube, Reels, or music before locking</string>
+    <string name="btn_arm_lock">Arm %1$dm Bedtime Lock</string>
+    <string name="btn_cancel_lock">Cancel Bedtime Lock</string>
+    <string name="btn_enable_admin">Enable Instant Lock</string>
+    <string name="btn_lock_now">Test Lock Now</string>
+    <string name="status_timer_armed">Armed • Zero-drain OS alarm set</string>
+    <string name="status_timer_idle">Ready • No background service running</string>
+    <string name="hint_admin_optional">Enable Instant Lock (Device Admin) to force-lock over active video players. Without it, SleepLock still pauses media so OS timeout can lock.</string>
+
+    <string name="guide_header_title">Built-In Phone Settings</string>
+    <string name="guide_header_subtitle">You can configure automatic sleep lock directly in Android settings without any background app running.</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_apply_15m">Set 15 Min Now</string>
+    <string name="btn_disable_admin">Disable Admin Lock</string>
+</resources>

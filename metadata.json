@@ -1,0 +1,6 @@
+{
+  "name": "SleepLock",
+  "description": "Zero-battery sleep detection and auto-lock manager using native Android screen timeout and one-shot bedtime lock timers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
